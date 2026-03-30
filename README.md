@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**hoangdokhai147/hoangdokhai147** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Do Khai, an AI Engineer based in Vietnam.
 
-Here are some ideas to get you started:
+I implement and build whatever I interested in that related to AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 I’m currently working on:
+- Building production-ready Computer Vision systems
+- Reading research papers
+## 🌱 I’m currently learning:
+- Large Multimodal Models
+- MLOps
+- Cloud deployment (AWS/GCP)
+- AI Agent
+## 👯 I’m looking to collaborate on ...
+## 🤔 I’m looking for help with:
+- Best practices for production ML systems
+- Scaling AI pipelines for enterprise workloads
+- Connecting with AI/ML communities
+## ⚡ Fun fact: 
+- I have two cats
+- I like coffee and tea
+- AoT is my favorite anime
+- **Hobbies:** code, anime, gym, reading.

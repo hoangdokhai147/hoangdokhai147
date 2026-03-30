@@ -12,7 +12,6 @@ I implement and build whatever I interested in that related to AI.
 - MLOps
 - Cloud deployment (AWS/GCP)
 - AI Agent
-## 👯 I’m looking to collaborate on ...
 ## 🤔 I’m looking for help with:
 - Best practices for production ML systems
 - Scaling AI pipelines for enterprise workloads

@@ -10,8 +10,7 @@ I implement and build whatever I interested in that related to AI.
 ## 🌱 I’m currently learning:
 - Large Multimodal Models
 - MLOps
-- Cloud deployment (AWS/GCP)
-- AI Agent
+- Computer Vision
 ## 🤔 I’m looking for help with:
 - Best practices for production ML systems
 - Scaling AI pipelines for enterprise workloads
